@@ -1,1 +1,2 @@
-* [WebViewでRequestした結果を取得する方法について](get-result-of-webview-post)
+* [WebViewでRequestしたbodyを取得する方法](get-result-of-webview-post)
+* [WebViewでResponseのstatus codeを取得する方法](get-status-code-of-webview)
