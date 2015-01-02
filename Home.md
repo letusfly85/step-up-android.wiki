@@ -3,3 +3,7 @@
 ## はまりどころ
 
 * [Tips](tips)
+
+## 調べ物
+
+* [Research](research)
